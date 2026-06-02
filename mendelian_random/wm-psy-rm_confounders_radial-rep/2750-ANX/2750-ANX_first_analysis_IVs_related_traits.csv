@@ -1,0 +1,6 @@
+rsid,trait,chr,pos,p,OR or BETA,95% CI (TEXT),MAPPED_GENE,PUBMEDID,FIRST AUTHOR,JOURNAL,Sample,STUDY ACCESSION
+rs1865249,Abnormality of refraction,8,141205883,5e-10,,"",DENND3 - SLC45A4,32231278,Hysi PG,Nat Genet,"542,934 European ancestry individuals",GCST010002
+rs10930040,brain connectivity measurement,2,162038256,1e-17,0.09,[0.068-0.112] unit decrease,DPP4,33875891,Smith SM,Nat Neurosci,"21,081 British ancestry individuals",GCST90006341
+rs10930040,functional brain measurement,2,162038256,3e-26,0.0872243,unit decrease,DPP4,35393594,Zhao B,Nat Genet,"34,691 British ancestry individuals",GCST90131346
+rs7561572,neuroimaging measurement,2,36914193,1e-58,,"",STRN,35164939,van der Meer D,Biol Psychiatry,"33,735 white British ancestry individuals",GCST90239729
+rs10930040,"attention deficit hyperactivity disorder, autism spectrum disorder, intelligence",2,162038256,4e-15,,"",DPP4,35764056,Rao S,Neuropsychobiology,"20,183 European ancestry ADHD cases, 18,381 European ancestry ASD cases, up to 63,160 European ancestry controls, 269,867 European ancestry individuals with intelligence measurements",GCST90134330

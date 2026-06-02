@@ -1,0 +1,6 @@
+chr.exposure,pos.exposure,effect_allele.exposure,other_allele.exposure,beta.exposure,se.exposure,eaf.exposure,pval.exposure,SNP,info.exposure,samplesize.exposure,exposure,mr_keep.exposure,pval_origin.exposure,id.exposure,data_source.exposure
+3,133771490,C,A,0.0546584,0.00992842,0.804894,3.68638e-08,rs6794370,0.99348,26333,exposure,TRUE,reported,GCST90302840.h,textfile
+4,102276925,G,A,-0.133616,0.0147551,0.0782375,1.358e-19,rs13135092,0.983414,26333,exposure,TRUE,reported,GCST90302840.h,textfile
+6,28333322,G,A,0.0642003,0.0117251,0.128639,4.36345e-08,rs7752448,1,26333,exposure,TRUE,reported,GCST90302840.h,textfile
+6,29510044,T,G,0.0602069,0.00979849,0.200908,8.02121e-10,rs1233478,1,26333,exposure,TRUE,reported,GCST90302840.h,textfile
+6,30598076,A,G,0.0608282,0.0105398,0.167726,7.86557e-09,rs9262120,0.999107,26333,exposure,TRUE,reported,GCST90302840.h,textfile

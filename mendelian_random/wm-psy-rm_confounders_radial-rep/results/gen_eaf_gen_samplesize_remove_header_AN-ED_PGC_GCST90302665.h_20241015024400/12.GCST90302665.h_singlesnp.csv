@@ -1,0 +1,10 @@
+exposure,outcome,id.exposure,id.outcome,samplesize,SNP,b,se,p
+exposure,outcome,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,26333,rs10747478,-0.0638529311936443,0.107661342055387,0.55312051325079
+exposure,outcome,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,26333,rs2008387,-0.0821037867251551,0.103757606830941,0.428766741830165
+exposure,outcome,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,26333,rs2287348,-0.190329206029512,0.105493569055509,0.0712033630676112
+exposure,outcome,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,26333,rs6589488,-0.171960336656277,0.0916693941627689,0.0606724284536871
+exposure,outcome,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,26333,rs73077200,-0.27207548214958,0.0812020782325653,0.000806374098383839
+exposure,outcome,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,26333,rs9821797,-0.24811978395787,0.080635864560843,0.00209067215617203
+exposure,outcome,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,26333,rs9874207,0.105042352894894,0.0980053008904536,0.283808629029784
+exposure,outcome,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,26333,All - Inverse variance weighted,-0.149434877440478,0.0496242200652528,0.00260106437819806
+exposure,outcome,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,26333,All - MR Egger,-0.488833403589256,0.119343201090641,0.0093912159064658

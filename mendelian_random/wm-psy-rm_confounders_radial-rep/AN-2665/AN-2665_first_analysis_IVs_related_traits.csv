@@ -1,0 +1,8 @@
+rsid,trait,chr,pos,p,OR or BETA,95% CI (TEXT),MAPPED_GENE,PUBMEDID,FIRST AUTHOR,JOURNAL,Sample,STUDY ACCESSION
+rs9821797,anorexia nervosa,3,48680820,7e-15,1.17,[1.13-1.21],NCKIPSD,31308545,Watson HJ,Nat Genet,"16,992 European ancestry cases, 55,525 European ancestry controls",GCST008465
+rs6589488,anorexia nervosa,11,115226236,6e-11,1.14,[1.1-1.18],CADM1,31308545,Watson HJ,Nat Genet,"16,992 European ancestry cases, 55,525 European ancestry controls",GCST008465
+rs2287348,anorexia nervosa,2,53812676,6e-09,1.11,[1.07-1.15],"ERLEC1, ASB3",31308545,Watson HJ,Nat Genet,"16,992 European ancestry cases, 55,525 European ancestry controls",GCST008465
+rs2008387,anorexia nervosa,10,129650500,2e-08,1.08,[1.06-1.1],MGMT,31308545,Watson HJ,Nat Genet,"16,992 European ancestry cases, 55,525 European ancestry controls",GCST008465
+rs9874207,anorexia nervosa,3,70970599,2e-08,1.08,[1.06-1.1],FOXP1,31308545,Watson HJ,Nat Genet,"16,992 European ancestry cases, 55,525 European ancestry controls",GCST008465
+rs10747478,anorexia nervosa,1,96435899,3e-08,1.08,[1.06-1.1],UBE2WP1 - EEF1A1P11,31308545,Watson HJ,Nat Genet,"16,992 European ancestry cases, 55,525 European ancestry controls",GCST008465
+rs2287348,"unipolar depression, anorexia nervosa",2,53812676,3e-08,0.0137,NR unit decrease,"ERLEC1, ASB3",33686288,Peyrot WJ,Nat Genet,"170,756 MDD cases, 16,992 anorexia nervosa cases",GCST90016613

@@ -1,0 +1,2 @@
+comparison,stratify_type,stratum_name,feature_name,t_value,p_value,cohen_d,feature_type,formula,covariates_used,case_n,control_n,case_mean,case_std,control_mean,control_std,regression_coef,std_error,model_r_squared,q_value,is_significant
+Comorb_ASD_ADHD_vs_Pure_ASD,age,0-12,TA_L_SMN,3.483321094950206,0.000583389485610896,0.5880972561812446,TA,TA_L_SMN_zscore ~ case_group,none,42,213,0.4224399802492163,0.8841315497676107,-0.13436510141608662,0.9584362727740342,0.5568050816653027,0.1598489104184242,0.045763830928592375,0.009334231769774336,True

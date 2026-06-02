@@ -1,0 +1,8 @@
+id.exposure,id.outcome,outcome,exposure,method,nsnp,b,se,pval
+GCST90302852.h,gen_N_eaf-SCZ_PGC2022,outcome,exposure,Inverse variance weighted,4,-0.488496873669471,0.1451050284263,0.000761270690666593
+GCST90302852.h,gen_N_eaf-SCZ_PGC2022,outcome,exposure,MR Egger,4,-0.0903083825832883,0.428730542455808,0.852679252298414
+GCST90302852.h,gen_N_eaf-SCZ_PGC2022,outcome,exposure,Weighted median,4,-0.592323932990735,0.147537499915967,5.95126764738301e-05
+GCST90302852.h,gen_N_eaf-SCZ_PGC2022,outcome,exposure,Weighted mode,4,-0.59980138437416,0.180235872219821,0.0447903007181744
+GCST90302852.h,gen_N_eaf-SCZ_PGC2022,outcome,exposure,Robust adjusted profile score (RAPS),4,-0.318412463661308,0.243483155078118,0.190961786471055
+GCST90302852.h,gen_N_eaf-SCZ_PGC2022,outcome,exposure,Contamination mixture method,4,-0.586793118121482,0.125,0.00622120867125771
+GCST90302852.h,gen_N_eaf-SCZ_PGC2022,outcome,exposure,Debiased inverse-variance weighted method,4,-0.502675889694534,0.130340553149746,0.000114958799305481

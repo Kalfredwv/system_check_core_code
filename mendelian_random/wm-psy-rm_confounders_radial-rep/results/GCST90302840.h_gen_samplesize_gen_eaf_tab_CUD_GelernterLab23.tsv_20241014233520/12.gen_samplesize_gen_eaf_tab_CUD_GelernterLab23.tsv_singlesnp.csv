@@ -1,0 +1,7 @@
+exposure,outcome,id.exposure,id.outcome,samplesize,SNP,b,se,p
+exposure,outcome,GCST90302840.h,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv,886025,rs1233478,-0.737457002436598,0.191008007387858,0.000112984209284591
+exposure,outcome,GCST90302840.h,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv,886025,rs6794370,0.118920422112612,0.440920334294454,0.787383717850951
+exposure,outcome,GCST90302840.h,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv,886025,rs7752448,-0.979746200562926,0.244547143860698,6.16591858179568e-05
+exposure,outcome,GCST90302840.h,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv,886025,rs9262120,-0.805547427015759,0.22851243337794,0.000423195357923014
+exposure,outcome,GCST90302840.h,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv,886025,All - Inverse variance weighted,-0.751346827715326,0.153385719060377,9.66130698775958e-07
+exposure,outcome,GCST90302840.h,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv,886025,All - MR Egger,-6.94461410772308,2.95597163802757,0.143248543334832

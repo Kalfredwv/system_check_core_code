@@ -1,0 +1,3 @@
+id.exposure,id.outcome,outcome,exposure,method,Q,Q_df,Q_pval
+gen_N_eaf-SCZ_PGC2022,ebi-sc206-GCST90302718,Left-hemisphere salience/ventral attention network to right-hemisphere default mode network white-matter structural connectivity || id:ebi-sc206-GCST90302718,exposure,MR Egger,201.55115927607,175,0.0825061553899245
+gen_N_eaf-SCZ_PGC2022,ebi-sc206-GCST90302718,Left-hemisphere salience/ventral attention network to right-hemisphere default mode network white-matter structural connectivity || id:ebi-sc206-GCST90302718,exposure,Inverse variance weighted,206.815485298751,176,0.055872202606874

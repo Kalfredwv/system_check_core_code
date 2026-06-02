@@ -1,0 +1,8 @@
+id.exposure,id.outcome,outcome,exposure,method,nsnp,b,se,pval
+GCST90302840.h,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,AN,GCST90302840,Inverse variance weighted,4,-0.693049626912084,0.157689571751862,1.10759951568846e-05
+GCST90302840.h,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,AN,GCST90302840,MR Egger,4,-4.47018201842922,2.72584684796511,0.24270100848015
+GCST90302840.h,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,AN,GCST90302840,Weighted median,4,-0.759573068485155,0.206119820727989,0.000228608868763606
+GCST90302840.h,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,AN,GCST90302840,Weighted mode,4,-0.872176167938286,0.296925829627754,0.0606395110865436
+GCST90302840.h,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,AN,GCST90302840,Robust adjusted profile score (RAPS),4,-0.707925716668936,0.181190105990516,9.34150791674218e-05
+GCST90302840.h,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,AN,GCST90302840,Contamination mixture method,4,-0.831693574640617,0.196428571428571,0.00173615582918093
+GCST90302840.h,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,AN,GCST90302840,Debiased inverse-variance weighted method,4,-0.714836751310847,0.175374929845828,4.58074331353129e-05

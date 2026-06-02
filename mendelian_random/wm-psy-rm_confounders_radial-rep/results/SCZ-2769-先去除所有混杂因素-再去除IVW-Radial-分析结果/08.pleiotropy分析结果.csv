@@ -1,0 +1,2 @@
+id.exposure,id.outcome,outcome,exposure,egger_intercept,se,pval
+gen_N_eaf-SCZ_PGC2022,GCST90302769.h,outcome,exposure,-0.00322133569915586,0.00224057732428353,0.152681440685398

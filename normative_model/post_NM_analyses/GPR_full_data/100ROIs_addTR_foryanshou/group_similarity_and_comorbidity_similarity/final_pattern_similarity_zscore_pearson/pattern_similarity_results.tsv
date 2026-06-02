@@ -1,0 +1,4 @@
+Group1	Group2	Method	Correlation	p_value	Conclusion	q_value	is_significant_after_correction
+ASD	ADHD	pearson	0.6298135762383655	0.008931109430111	高度正相关（模式相似）	0.026793328290333	True
+ASD	Comorbid_ASD_ADHD	pearson	-0.468225693501906	0.067375651496494	无显著统计学关联	0.1010634772447411	False
+ADHD	Comorbid_ASD_ADHD	pearson	-0.3055771461423729	0.249751052172264	无显著统计学关联	0.249751052172264	False

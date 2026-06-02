@@ -1,0 +1,3 @@
+id.exposure,id.outcome,outcome,exposure,method,Q,Q_df,Q_pval
+GCST90302751.h,gen_eaf_gen_samplesize_gen_iPSYCH-PGC_ASD_Nov2017,ASD,GCST90302751,MR Egger,2.86882678517524,3,0.412294765399209
+GCST90302751.h,gen_eaf_gen_samplesize_gen_iPSYCH-PGC_ASD_Nov2017,ASD,GCST90302751,Inverse variance weighted,3.14712596231499,4,0.533513092171725

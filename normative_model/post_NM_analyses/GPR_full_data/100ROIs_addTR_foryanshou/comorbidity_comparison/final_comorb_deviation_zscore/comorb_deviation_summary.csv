@@ -1,0 +1,6 @@
+stratify_type,stratum_name,总特征数,FDR显著特征数,原始P显著数,平均效应量
+age,0-12,16,0,1,0.188
+age,12-100,16,0,0,0.024
+gender,female,16,0,2,0.116
+gender,male,16,0,1,0.131
+overall,overall,16,1,2,0.122

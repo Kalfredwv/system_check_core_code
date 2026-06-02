@@ -1,0 +1,8 @@
+exposure,outcome,id.exposure,id.outcome,samplesize,SNP,b,se,p
+exposure,outcome,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,26333,rs10747478,-0.205228182688503,0.04058209370073,4.25653845209322e-07
+exposure,outcome,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,26333,rs2008387,-0.20396236692227,0.0408049392698086,5.77862450166422e-07
+exposure,outcome,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,26333,rs2287348,-0.187239529061977,0.0408522147405199,4.57610322112032e-06
+exposure,outcome,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,26333,rs6589488,-0.190887868077683,0.0417220434614866,4.75701278841165e-06
+exposure,outcome,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,26333,rs73077200,-0.164005704037433,0.0429610090678737,0.000134784699686842
+exposure,outcome,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,26333,rs9821797,-0.170404518612828,0.0430459956584514,7.53710207407198e-05
+exposure,outcome,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,26333,All,-0.187639871406444,0.0379738969941111,7.76091162723568e-07

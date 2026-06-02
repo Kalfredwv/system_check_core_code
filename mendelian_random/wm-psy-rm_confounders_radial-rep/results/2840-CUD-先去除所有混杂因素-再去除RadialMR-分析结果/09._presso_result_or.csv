@@ -1,0 +1,3 @@
+Exposure,MR Analysis,Causal Estimate,Sd,T-stat,P-value,lo_ci,up_ci,or,or_lci95,or_uci95,id.exposure,id.outcome
+beta.exposure,Raw,-0.751346827715326,0.153385719060377,-4.89841448289963,0.0162817321207428,-1.05198283707367,-0.450710818356987,0.471730784607166,0.34924456702942,0.637175074873381,GCST90302840.h,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv
+beta.exposure,Outlier-corrected,,,,,,,,,,GCST90302840.h,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv

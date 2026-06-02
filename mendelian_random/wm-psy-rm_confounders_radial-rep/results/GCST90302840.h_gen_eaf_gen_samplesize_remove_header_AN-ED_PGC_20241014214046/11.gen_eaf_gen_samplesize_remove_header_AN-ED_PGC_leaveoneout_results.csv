@@ -1,0 +1,7 @@
+exposure,outcome,id.exposure,id.outcome,samplesize,SNP,b,se,p
+exposure,outcome,GCST90302840.h,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,71234,rs1233478,-0.323042094368246,0.205631195482524,0.116187747571125
+exposure,outcome,GCST90302840.h,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,71234,rs13135092,-0.693049629345128,0.157689571751862,1.10759943701694e-05
+exposure,outcome,GCST90302840.h,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,71234,rs6794370,-0.458714239517602,0.248257091127601,0.0646401498585823
+exposure,outcome,GCST90302840.h,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,71234,rs7752448,-0.365073899769721,0.220352500314633,0.0975655367193167
+exposure,outcome,GCST90302840.h,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,71234,rs9262120,-0.388886913528998,0.238880868280198,0.103534774443199
+exposure,outcome,GCST90302840.h,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,71234,All,-0.43310197104817,0.198011642432918,0.0287239078895973

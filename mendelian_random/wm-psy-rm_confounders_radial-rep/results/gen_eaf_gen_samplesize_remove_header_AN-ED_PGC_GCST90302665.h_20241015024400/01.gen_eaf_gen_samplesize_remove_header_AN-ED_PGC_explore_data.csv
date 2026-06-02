@@ -1,0 +1,10 @@
+SNP,chr.exposure,pos.exposure,other_allele.exposure,effect_allele.exposure,beta.exposure,se.exposure,pval.exposure,samplesize.exposure,eaf.exposure,exposure,mr_keep.exposure,pval_origin.exposure,id.exposure,data_source.exposure
+rs13100344,3,94605107,A,T,0.0745971382067833,0.0136,4.209e-08,72517,0.5317,exposure,TRUE,reported,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,textfile
+rs2008387,10,131448764,A,G,-0.0815029399606216,0.0145,1.725e-08,72517,0.6534,exposure,TRUE,reported,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,textfile
+rs73077200,3,49826987,T,C,-0.169105277831338,0.0231,2.768e-13,72517,0.8988,exposure,TRUE,reported,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,textfile
+rs9821797,3,48718253,A,T,-0.156595332223074,0.0201,6.987e-15,72517,0.8732,exposure,TRUE,reported,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,textfile
+rs370838138,5,25081845,C,G,0.0753022587095424,0.0136,3.173e-08,72517,0.5828,exposure,TRUE,reported,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,textfile
+rs9874207,3,71019750,C,T,-0.0812968270859734,0.0145,2.048e-08,72517,0.5092,exposure,TRUE,reported,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,textfile
+rs6589488,11,115096956,T,A,0.127302030373182,0.0195,6.305e-11,72517,0.1401,exposure,TRUE,reported,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,textfile
+rs2287348,2,54039813,T,C,-0.104405416354854,0.0179,5.619e-09,72517,0.8027,exposure,TRUE,reported,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,textfile
+rs10747478,1,96901455,G,T,0.0757009883436821,0.0137,3.133e-08,72517,0.4192,exposure,TRUE,reported,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,textfile

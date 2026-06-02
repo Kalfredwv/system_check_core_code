@@ -1,0 +1,8 @@
+$`Global Test`
+$`Global Test`$RSSobs
+[1] 205.8409
+
+$`Global Test`$Pvalue
+[1] 0.08
+
+

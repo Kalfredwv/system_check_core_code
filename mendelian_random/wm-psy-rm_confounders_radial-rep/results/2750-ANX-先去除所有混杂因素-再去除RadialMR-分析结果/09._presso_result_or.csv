@@ -1,0 +1,3 @@
+Exposure,MR Analysis,Causal Estimate,Sd,T-stat,P-value,lo_ci,up_ci,or,or_lci95,or_uci95,id.exposure,id.outcome
+beta.exposure,Raw,0.255468412761884,0.0668608002830408,3.82089971523544,0.0315540891306671,0.124421244207124,0.386515581316644,1.29106623115736,1.13249282657754,1.4718433301447,GCST90302750.h,gen_samplesize_ANX_disorder_finngen_R11_KRA_PSY_ANXIETY_EXMORE
+beta.exposure,Outlier-corrected,,,,,,,,,,GCST90302750.h,gen_samplesize_ANX_disorder_finngen_R11_KRA_PSY_ANXIETY_EXMORE

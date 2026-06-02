@@ -1,0 +1,13 @@
+comparison,stratify_type,stratum_name,总特征数,FDR显著特征数,原始P显著数,平均效应量
+Comorb_ASD_ADHD_vs_Pure_ADHD,age,0-12,16,0,1,0.127
+Comorb_ASD_ADHD_vs_Pure_ADHD,age,12-100,16,0,0,-0.013
+Comorb_ASD_ADHD_vs_Pure_ADHD,gender,female,16,0,2,0.15
+Comorb_ASD_ADHD_vs_Pure_ADHD,gender,male,16,0,0,0.05
+Comorb_ASD_ADHD_vs_Pure_ASD,age,0-12,16,1,6,0.277
+Comorb_ASD_ADHD_vs_Pure_ASD,age,12-100,16,0,0,0.007
+Comorb_ASD_ADHD_vs_Pure_ASD,gender,female,16,0,1,0.177
+Comorb_ASD_ADHD_vs_Pure_ASD,gender,male,16,0,2,0.128
+Comorb_ASD_ADHD_vs_TDC,age,0-12,16,0,1,0.191
+Comorb_ASD_ADHD_vs_TDC,age,12-100,16,0,1,0.002
+Comorb_ASD_ADHD_vs_TDC,gender,female,16,0,1,0.072
+Comorb_ASD_ADHD_vs_TDC,gender,male,16,0,1,0.132

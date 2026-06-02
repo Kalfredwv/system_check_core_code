@@ -1,0 +1,2 @@
+comparison,feature_name,regression_coef,std_error,t_value,p_value,cohen_d,model_r_squared,q_value,is_significant
+Comorb_ASD_ADHD_vs_Pure_ASD,TA_L_SMN,0.39431344900021714,0.12947692994851315,3.0454340333603596,0.0023980655485145615,0.38312101144042165,0.011224679644276758,0.038369048776232983,True

@@ -1,0 +1,6 @@
+chr.outcome,pos.outcome,other_allele.outcome,effect_allele.outcome,SNP,pval.outcome,beta.outcome,se.outcome,eaf.outcome,samplesize.outcome,outcome,mr_keep.outcome,pval_origin.outcome,id.outcome,data_source.outcome
+1,207857507,G,A,rs2796245,0.259535,0.0103778,0.00920431,0.814416,380946,outcome,TRUE,reported,gen_samplesize_ANX_disorder_finngen_R11_KRA_PSY_ANXIETY_EXMORE,textfile
+2,24798168,G,C,rs62140562,0.607107,0.00390832,0.00760068,0.335756,380946,outcome,TRUE,reported,gen_samplesize_ANX_disorder_finngen_R11_KRA_PSY_ANXIETY_EXMORE,textfile
+2,36914193,A,G,rs7561572,0.00432643,0.0204802,0.00717767,0.530238,380946,outcome,TRUE,reported,gen_samplesize_ANX_disorder_finngen_R11_KRA_PSY_ANXIETY_EXMORE,textfile
+2,162038256,A,G,rs10930040,0.00583808,0.020168,0.00731588,0.39925,380946,outcome,TRUE,reported,gen_samplesize_ANX_disorder_finngen_R11_KRA_PSY_ANXIETY_EXMORE,textfile
+8,141205883,A,C,rs1865249,0.0361169,0.0155926,0.00744062,0.631515,380946,outcome,TRUE,reported,gen_samplesize_ANX_disorder_finngen_R11_KRA_PSY_ANXIETY_EXMORE,textfile

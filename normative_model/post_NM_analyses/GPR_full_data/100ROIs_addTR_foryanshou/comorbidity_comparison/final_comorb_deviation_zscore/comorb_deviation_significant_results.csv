@@ -1,0 +1,2 @@
+group_name,stratify_type,stratum_name,feature,feature_type,n,mean,std,baseline,baseline_diff,cohens_d,t_value,p_value,q_value,is_significant
+Comorb_ASD_ADHD,overall,overall,TA_L_SMN,TA,69,0.3264377182974626,0.8821170153356346,0.0,0.3264377182974626,0.37006169546934436,3.073963310337578,0.003039305906628846,0.04862889450606154,True

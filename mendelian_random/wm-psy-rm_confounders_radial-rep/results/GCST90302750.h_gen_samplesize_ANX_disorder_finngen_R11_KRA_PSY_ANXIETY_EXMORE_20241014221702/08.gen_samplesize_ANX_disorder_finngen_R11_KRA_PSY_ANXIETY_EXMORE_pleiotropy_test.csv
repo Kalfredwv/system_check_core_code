@@ -1,0 +1,2 @@
+id.exposure,id.outcome,outcome,exposure,egger_intercept,se,pval
+GCST90302750.h,gen_samplesize_ANX_disorder_finngen_R11_KRA_PSY_ANXIETY_EXMORE,outcome,exposure,-0.0398293165082647,0.0722815556548699,0.619995217099884

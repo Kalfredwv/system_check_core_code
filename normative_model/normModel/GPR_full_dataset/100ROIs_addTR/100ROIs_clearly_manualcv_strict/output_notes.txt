@@ -1,0 +1,11 @@
+说明：
+1) yhat_estimate.txt / ys2_estimate.txt 为 scaled-space 的HC OOF聚合输出（保留旧流程兼容性）。
+2) yhat_estimate_scaled.txt / ys2_estimate_scaled.txt 为显式命名的 scaled-space HC OOF输出。
+3) yhat_estimate_raw.txt / ys2_estimate_raw.txt 为反标准化后的 raw-space HC OOF输出。
+4) yhat_patient.txt / ys2_patient.txt 以及 yhat_patient_scaled.txt / ys2_patient_scaled.txt 为患者 scaled-space 输出。
+5) yhat_patient_raw.txt / ys2_patient_raw.txt 为患者 raw-space 输出。
+6) hc_samples_cv_results.csv 与 patient_zscore_results.csv 中同时保存了 scaled/raw/zscore 三类结果。
+7) 建议后续统计分析优先使用 *_zscore 列；pred_mean/pred_std 主要用于预测值解释与可视化。
+8) 每折模型文件保存在 manual_cv_folds/fold_xx/Models/ 下。
+9) 最终 full-HC 模型文件保存在 final_model_fit/Models/ 下。
+10) saved_model_inventory.csv 记录了各阶段实际保存的模型文件数量。

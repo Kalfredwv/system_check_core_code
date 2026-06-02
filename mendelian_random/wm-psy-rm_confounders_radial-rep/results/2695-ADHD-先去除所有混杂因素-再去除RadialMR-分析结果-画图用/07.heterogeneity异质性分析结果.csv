@@ -1,0 +1,3 @@
+id.exposure,id.outcome,outcome,exposure,method,Q,Q_df,Q_pval
+GCST90302695.h,gen_N_eaf_beta-ADHD_PGC2022,ADHD,GCST90302695,MR Egger,3.40689417602216,2,0.182054881981906
+GCST90302695.h,gen_N_eaf_beta-ADHD_PGC2022,ADHD,GCST90302695,Inverse variance weighted,3.5294070498881,3,0.316968105586249

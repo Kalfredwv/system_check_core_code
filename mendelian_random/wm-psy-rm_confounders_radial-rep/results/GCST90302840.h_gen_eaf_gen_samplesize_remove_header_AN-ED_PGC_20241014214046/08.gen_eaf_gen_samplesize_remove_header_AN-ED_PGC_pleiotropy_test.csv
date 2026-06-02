@@ -1,0 +1,2 @@
+id.exposure,id.outcome,outcome,exposure,egger_intercept,se,pval
+GCST90302840.h,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,outcome,exposure,-0.0676981995330893,0.0315307185775805,0.121043792350825

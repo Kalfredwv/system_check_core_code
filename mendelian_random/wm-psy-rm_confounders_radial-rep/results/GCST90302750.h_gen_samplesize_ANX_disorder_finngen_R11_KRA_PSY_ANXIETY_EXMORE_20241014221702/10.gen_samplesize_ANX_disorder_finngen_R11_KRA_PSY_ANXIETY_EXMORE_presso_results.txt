@@ -1,0 +1,28 @@
+$`Global Test`
+$`Global Test`$RSSobs
+[1] 29.12589
+
+$`Global Test`$Pvalue
+[1] 0.008
+
+
+$`Outlier Test`
+        RSSobs               Pvalue
+1 1.056888e-03 <0.00166666666666667
+2 1.408466e-04    0.603333333333333
+3 1.109342e-05                    1
+4 3.422683e-06                    1
+5 3.423376e-04   0.0433333333333333
+
+$`Distortion Test`
+$`Distortion Test`$`Outliers Indices`
+[1] 1 5
+
+$`Distortion Test`$`Distortion Coefficient`
+beta.exposure 
+    -37.63677 
+
+$`Distortion Test`$Pvalue
+[1] 0.6683333
+
+

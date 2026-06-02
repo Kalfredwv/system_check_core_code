@@ -1,0 +1,8 @@
+id.exposure,id.outcome,outcome,exposure,method,nsnp,b,se,pval
+GCST90302751.h,gen_eaf_gen_samplesize_gen_iPSYCH-PGC_ASD_Nov2017,outcome,exposure,Inverse variance weighted,5,-0.605507859897388,0.146533161415506,3.59269896230995e-05
+GCST90302751.h,gen_eaf_gen_samplesize_gen_iPSYCH-PGC_ASD_Nov2017,outcome,exposure,MR Egger,5,-0.133264991215831,0.907091935738155,0.892517031724695
+GCST90302751.h,gen_eaf_gen_samplesize_gen_iPSYCH-PGC_ASD_Nov2017,outcome,exposure,Weighted median,5,-0.651027248589545,0.197791437006236,0.000996604677988461
+GCST90302751.h,gen_eaf_gen_samplesize_gen_iPSYCH-PGC_ASD_Nov2017,outcome,exposure,Weighted mode,5,-0.390274616178153,0.281091294654437,0.237325485954308
+GCST90302751.h,gen_eaf_gen_samplesize_gen_iPSYCH-PGC_ASD_Nov2017,outcome,exposure,Robust adjusted profile score (RAPS),5,-0.614981910903568,0.163348747061495,0.000166655704223907
+GCST90302751.h,gen_eaf_gen_samplesize_gen_iPSYCH-PGC_ASD_Nov2017,outcome,exposure,Contamination mixture method,5,-0.607914846405468,0.214285714285714,0.00385935092893023
+GCST90302751.h,gen_eaf_gen_samplesize_gen_iPSYCH-PGC_ASD_Nov2017,outcome,exposure,Debiased inverse-variance weighted method,5,-0.623376267521361,0.158719069428876,8.58174127103107e-05

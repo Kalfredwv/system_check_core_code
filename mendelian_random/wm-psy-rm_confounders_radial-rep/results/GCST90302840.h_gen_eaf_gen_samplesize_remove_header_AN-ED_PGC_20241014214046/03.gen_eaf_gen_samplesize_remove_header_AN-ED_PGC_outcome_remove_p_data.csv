@@ -1,0 +1,6 @@
+SNP,chr.outcome,pos.outcome,other_allele.outcome,effect_allele.outcome,beta.outcome,se.outcome,pval.outcome,samplesize.outcome,eaf.outcome,outcome,mr_keep.outcome,pval_origin.outcome,id.outcome,data_source.outcome
+rs1233478,6,29477821,T,G,0.055302247784655,0.0176,0.001698,71234,0.8436,outcome,TRUE,reported,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,textfile
+rs7752448,6,28301099,G,A,0.0565031992337321,0.0222,0.01109,72517,0.91002,outcome,TRUE,reported,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,textfile
+rs9262120,6,30565853,A,G,0.0416984103556758,0.0198,0.03484,71234,0.90082,outcome,TRUE,reported,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,textfile
+rs6794370,3,133490334,C,A,0.0167981182758809,0.0167,0.3155,72517,0.2147,outcome,TRUE,reported,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,textfile
+rs13135092,4,103198082,G,A,0.00259662584726591,0.0278,0.9268,72517,0.91718,outcome,TRUE,reported,gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,textfile

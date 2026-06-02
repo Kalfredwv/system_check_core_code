@@ -1,0 +1,9 @@
+﻿disease_name,stratify_type,stratum_name,总特征数,FDR显著特征数,原始P显著数,平均效应量
+ADHD,age,age_ge_12,16,0,0,0.035
+ADHD,age,age_lt_12,16,0,1,0.052
+ADHD,gender,female,16,0,3,-0.064
+ADHD,gender,male,16,0,1,0.074
+ASD,age,age_ge_12,16,0,0,0.008
+ASD,age,age_lt_12,16,2,5,-0.093
+ASD,gender,female,16,0,3,-0.115
+ASD,gender,male,16,0,0,-0.0

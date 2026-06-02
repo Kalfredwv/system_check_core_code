@@ -1,0 +1,4 @@
+Group1,Group2,Method,Correlation,p_value,Conclusion,q_value,is_significant_after_correction
+ASD,ADHD,pearson,0.6298135762383655,0.008931109430111005,高度正相关（模式相似）,0.026793328290333016,True
+ASD,Comorbid_ASD_ADHD,pearson,-0.468225693501906,0.06737565149649409,无显著统计学关联,0.10106347724474114,False
+ADHD,Comorbid_ASD_ADHD,pearson,-0.30557714614237297,0.24975105217226407,无显著统计学关联,0.24975105217226407,False

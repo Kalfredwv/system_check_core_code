@@ -1,0 +1,4 @@
+rsid,trait,chr,pos,p,OR or BETA,95% CI (TEXT),MAPPED_GENE,PUBMEDID,FIRST AUTHOR,JOURNAL,Sample,STUDY ACCESSION
+rs11784501,body height,8,143939147,4e-36,0.0181,[0.015-0.021] unit decrease,PLEC,34594039,Sakaue S,Nat Genet,"360,388 European ancestry individuals, 165,056 East Asian ancestry individuals",GCST90018959
+rs7605601,heart failure,2,36920832,1e-11,0.028015,[0.02-0.036] unit increase,STRN,36376295,Levin MG,Nat Commun,"5,791 African ancestry cases, 20,883 African ancestry controls, 1,170 admixed ancestry cases, 13,217 admixed ancestry controls, 12,665 East Asian ancestry cases, 245,263 East Asian ancestry controls, 95,524 European ancestry cases, 1,270,968 European ancestry controls",GCST90162626
+rs11784501,platelet measurement,8,143939147,2e-11,0.0551103,[0.039-0.071] SD units decrease,PLEC,37596262,Akbari P,Nat Commun,"29,662 European ancestry individuals",GCST90281194

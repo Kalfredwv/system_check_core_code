@@ -1,0 +1,8 @@
+id.exposure,id.outcome,outcome,exposure,method,nsnp,b,se,pval
+gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,outcome,exposure,Inverse variance weighted,7,-0.149434877440478,0.0496242200652528,0.00260106437819806
+gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,outcome,exposure,MR Egger,7,-0.488833403589256,0.119343201090641,0.0093912159064658
+gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,outcome,exposure,Weighted median,7,-0.178049616873466,0.0508684917506298,0.000464918737464519
+gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,outcome,exposure,Weighted mode,7,-0.207857711502667,0.0687627382828773,0.0233121699639252
+gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,outcome,exposure,Robust adjusted profile score (RAPS),7,-0.17736965983846,0.045117688367608,8.44995171634105e-05
+gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,outcome,exposure,Contamination mixture method,7,-0.185299124981815,0.048469387755102,0.00550450377979054
+gen_eaf_gen_samplesize_remove_header_AN-ED_PGC,GCST90302665.h,outcome,exposure,Debiased inverse-variance weighted method,7,-0.153253781220452,0.0465451903934905,0.000992725122831837

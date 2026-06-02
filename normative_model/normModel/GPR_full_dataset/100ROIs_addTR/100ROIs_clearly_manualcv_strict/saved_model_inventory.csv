@@ -1,0 +1,12 @@
+stage,fold,model_dir,n_saved_model_files
+manual_cv_fold,1,/home/xiaokw/nmModel/normModel/GPR_full_dataset/100ROIs_addTR/100ROIs_clearly_manualcv_strict/manual_cv_folds/fold_01/Models,16
+manual_cv_fold,2,/home/xiaokw/nmModel/normModel/GPR_full_dataset/100ROIs_addTR/100ROIs_clearly_manualcv_strict/manual_cv_folds/fold_02/Models,16
+manual_cv_fold,3,/home/xiaokw/nmModel/normModel/GPR_full_dataset/100ROIs_addTR/100ROIs_clearly_manualcv_strict/manual_cv_folds/fold_03/Models,16
+manual_cv_fold,4,/home/xiaokw/nmModel/normModel/GPR_full_dataset/100ROIs_addTR/100ROIs_clearly_manualcv_strict/manual_cv_folds/fold_04/Models,16
+manual_cv_fold,5,/home/xiaokw/nmModel/normModel/GPR_full_dataset/100ROIs_addTR/100ROIs_clearly_manualcv_strict/manual_cv_folds/fold_05/Models,16
+manual_cv_fold,6,/home/xiaokw/nmModel/normModel/GPR_full_dataset/100ROIs_addTR/100ROIs_clearly_manualcv_strict/manual_cv_folds/fold_06/Models,16
+manual_cv_fold,7,/home/xiaokw/nmModel/normModel/GPR_full_dataset/100ROIs_addTR/100ROIs_clearly_manualcv_strict/manual_cv_folds/fold_07/Models,16
+manual_cv_fold,8,/home/xiaokw/nmModel/normModel/GPR_full_dataset/100ROIs_addTR/100ROIs_clearly_manualcv_strict/manual_cv_folds/fold_08/Models,16
+manual_cv_fold,9,/home/xiaokw/nmModel/normModel/GPR_full_dataset/100ROIs_addTR/100ROIs_clearly_manualcv_strict/manual_cv_folds/fold_09/Models,16
+manual_cv_fold,10,/home/xiaokw/nmModel/normModel/GPR_full_dataset/100ROIs_addTR/100ROIs_clearly_manualcv_strict/manual_cv_folds/fold_10/Models,16
+final_full_hc_model,NA,/home/xiaokw/nmModel/normModel/GPR_full_dataset/100ROIs_addTR/100ROIs_clearly_manualcv_strict/final_model_fit/Models,16

@@ -1,0 +1,8 @@
+id.exposure,id.outcome,outcome,exposure,method,nsnp,b,se,pval
+GCST90302695.h,gen_N_eaf_beta-ADHD_PGC2022,outcome,exposure,Inverse variance weighted,4,-0.440666164704568,0.11797593830366,0.000187550645998539
+GCST90302695.h,gen_N_eaf_beta-ADHD_PGC2022,outcome,exposure,MR Egger,4,-0.0344685196892139,1.52128301326773,0.983980760742702
+GCST90302695.h,gen_N_eaf_beta-ADHD_PGC2022,outcome,exposure,Weighted median,4,-0.431344269829432,0.143588138684145,0.0026642177322551
+GCST90302695.h,gen_N_eaf_beta-ADHD_PGC2022,outcome,exposure,Weighted mode,4,-0.508539512318058,0.216552047844768,0.10045643592456
+GCST90302695.h,gen_N_eaf_beta-ADHD_PGC2022,outcome,exposure,Robust adjusted profile score (RAPS),4,-0.450551902872729,0.122391361482426,0.000232102937501763
+GCST90302695.h,gen_N_eaf_beta-ADHD_PGC2022,outcome,exposure,Contamination mixture method,4,-0.544801144272703,0.158163265306122,0.00620201451593951
+GCST90302695.h,gen_N_eaf_beta-ADHD_PGC2022,outcome,exposure,Debiased inverse-variance weighted method,4,-0.453938438401316,0.119162162710386,0.000139294525796947

@@ -1,0 +1,8 @@
+id.exposure,id.outcome,outcome,exposure,method,nsnp,b,se,pval
+GCST90302840.h,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv,CUD,GCST90302840,Inverse variance weighted,4,-0.751346827715326,0.153385719060377,9.66130698775958e-07
+GCST90302840.h,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv,CUD,GCST90302840,MR Egger,4,-6.94461410772308,2.95597163802757,0.143248543334832
+GCST90302840.h,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv,CUD,GCST90302840,Weighted median,4,-0.777394585502677,0.170087137119,4.86407339070553e-06
+GCST90302840.h,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv,CUD,GCST90302840,Weighted mode,4,-0.787464970906175,0.178003715331992,0.0214503181847488
+GCST90302840.h,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv,CUD,GCST90302840,Robust adjusted profile score (RAPS),4,-0.77231916556941,0.148404745848881,1.94896394191049e-07
+GCST90302840.h,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv,CUD,GCST90302840,Contamination mixture method,4,-0.818840488284323,0.122448979591837,0.00237285402271403
+GCST90302840.h,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv,CUD,GCST90302840,Debiased inverse-variance weighted method,4,-0.774300221153917,0.145858083093423,1.10478775201199e-07

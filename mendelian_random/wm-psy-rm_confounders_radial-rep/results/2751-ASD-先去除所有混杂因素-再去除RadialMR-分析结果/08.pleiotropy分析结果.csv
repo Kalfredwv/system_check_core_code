@@ -1,0 +1,2 @@
+id.exposure,id.outcome,outcome,exposure,egger_intercept,se,pval
+GCST90302751.h,gen_eaf_gen_samplesize_gen_iPSYCH-PGC_ASD_Nov2017,outcome,exposure,-0.0224837171276102,0.0426198727075564,0.634345112832351

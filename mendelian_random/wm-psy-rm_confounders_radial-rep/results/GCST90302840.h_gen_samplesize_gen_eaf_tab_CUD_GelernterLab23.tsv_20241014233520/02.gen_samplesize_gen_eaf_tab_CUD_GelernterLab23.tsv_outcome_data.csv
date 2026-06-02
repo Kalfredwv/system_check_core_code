@@ -1,0 +1,6 @@
+SNP,chr.outcome,pos.outcome,effect_allele.outcome,other_allele.outcome,beta.outcome,se.outcome,pval.outcome,eaf.outcome,samplesize.outcome,outcome,mr_keep.outcome,pval_origin.outcome,id.outcome,data_source.outcome
+rs1233478,6,29477821,T,G,-0.0444,0.0115,0.0001135,0.8436,886025,outcome,TRUE,reported,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv,textfile
+rs13135092,4,103198082,A,G,0.0765,0.0162,2.305e-06,0.91718,886025,outcome,TRUE,reported,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv,textfile
+rs6794370,3,133490334,A,C,-0.0065,0.0241,0.7874,0.7853,886025,outcome,TRUE,reported,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv,textfile
+rs7752448,6,28301099,A,G,0.0629,0.0157,6.143e-05,0.91002,886025,outcome,TRUE,reported,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv,textfile
+rs9262120,6,30565853,A,G,-0.049,0.0139,0.0004306,0.90082,886025,outcome,TRUE,reported,gen_samplesize_gen_eaf_tab_CUD_GelernterLab23.tsv,textfile

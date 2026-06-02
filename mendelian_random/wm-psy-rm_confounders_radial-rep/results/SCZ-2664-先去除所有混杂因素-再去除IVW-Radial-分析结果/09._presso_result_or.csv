@@ -1,0 +1,3 @@
+Exposure,MR Analysis,Causal Estimate,Sd,T-stat,P-value,lo_ci,up_ci,or,or_lci95,or_uci95,id.exposure,id.outcome
+beta.exposure,Raw,0.0434166869546091,0.0107745448703133,4.02956110695994,9.2222576143716e-05,0.0222985790087951,0.0645347949004231,1.04437298079384,1.02254905057711,1.06666269202111,gen_N_eaf-SCZ_PGC2022,GCST90302664.h
+beta.exposure,Outlier-corrected,,,,,,,,,,gen_N_eaf-SCZ_PGC2022,GCST90302664.h

@@ -1,0 +1,3 @@
+id.exposure,id.outcome,outcome,exposure,method,Q,Q_df,Q_pval
+GCST90302750.h,gen_samplesize_ANX_disorder_finngen_R11_KRA_PSY_ANXIETY_EXMORE,ANX,GCST90302750,MR Egger,2.36445787307697,2,0.306594596531036
+GCST90302750.h,gen_samplesize_ANX_disorder_finngen_R11_KRA_PSY_ANXIETY_EXMORE,ANX,GCST90302750,Inverse variance weighted,2.39816480018252,3,0.49397633601087

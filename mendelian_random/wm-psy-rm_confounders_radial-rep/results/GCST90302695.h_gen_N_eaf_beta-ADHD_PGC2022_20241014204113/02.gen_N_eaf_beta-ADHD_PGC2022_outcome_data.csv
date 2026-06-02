@@ -1,0 +1,5 @@
+chr.outcome,SNP,pos.outcome,effect_allele.outcome,other_allele.outcome,se.outcome,pval.outcome,beta.outcome,eaf.outcome,samplesize.outcome,outcome,mr_keep.outcome,pval_origin.outcome,id.outcome,data_source.outcome
+8,rs11784501,145013315,G,T,0.0098,0.4271,0.0077995046323818,0.601744845566522,225534,outcome,TRUE,reported,gen_N_eaf_beta-ADHD_PGC2022,textfile
+2,rs7605601,37147975,T,G,0.0093,0.00171,0.0291023874205329,0.524029317087446,225534,outcome,TRUE,reported,gen_N_eaf_beta-ADHD_PGC2022,textfile
+18,rs3786419,21740923,A,C,0.0099,0.06979,-0.0178992398878318,0.340598260129293,225534,outcome,TRUE,reported,gen_N_eaf_beta-ADHD_PGC2022,textfile
+4,rs1391763,54755338,T,A,0.0128,0.01211,-0.0319964709431669,0.16,225534,outcome,TRUE,reported,gen_N_eaf_beta-ADHD_PGC2022,textfile
